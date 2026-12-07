@@ -1,0 +1,159 @@
+{
+  "type": "Feature",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json",
+    "https://stac-extensions.github.io/raster/v1.1.0/schema.json"
+  ],
+  "id": "USGS_1M_10_x44y473_OR_2023OLC_BLM_Fires_C25",
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -123.73181772273713,
+          42.63005580142885
+        ],
+        [
+          -123.60972135565231,
+          42.63077068896087
+        ],
+        [
+          -123.6106034132335,
+          42.720929657161356
+        ],
+        [
+          -123.73287637657246,
+          42.72021252391551
+        ],
+        [
+          -123.73181772273713,
+          42.63005580142885
+        ]
+      ]
+    ]
+  },
+  "bbox": [
+    -123.73287637657246,
+    42.63005580142885,
+    -123.60972135565231,
+    42.720929657161356
+  ],
+  "properties": {
+    "start_datetime": "2023-07-30T00:00:00Z",
+    "end_datetime": "2023-09-21T00:00:00Z",
+    "proj:geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            439994.00001205923,
+            4719994.000013312
+          ],
+          [
+            450006.00001205923,
+            4719994.000013312
+          ],
+          [
+            450006.00001205923,
+            4730006.000013312
+          ],
+          [
+            439994.00001205923,
+            4730006.000013312
+          ],
+          [
+            439994.00001205923,
+            4719994.000013312
+          ]
+        ]
+      ]
+    },
+    "proj:bbox": [
+      439994.00001205923,
+      4719994.000013312,
+      450006.00001205923,
+      4730006.000013312
+    ],
+    "proj:shape": [
+      10012,
+      10012
+    ],
+    "proj:transform": [
+      1.0,
+      0.0,
+      439994.00001205923,
+      0.0,
+      -1.0,
+      4730006.000013312,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "datetime": null,
+    "proj:code": "EPSG:26910"
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "./collection.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "collection",
+      "href": "./collection.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "./collection.json",
+      "type": "application/json"
+    }
+  ],
+  "assets": {
+    "elevation": {
+      "href": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/OR_2023OLC_BLM_Fires_C25/TIFF/USGS_1M_10_x44y473_OR_2023OLC_BLM_Fires_C25.tif",
+      "type": "image/tiff; application=geotiff",
+      "raster:bands": [
+        {
+          "data_type": "float32",
+          "scale": 1.0,
+          "offset": 0.0,
+          "sampling": "area",
+          "nodata": -999999.0,
+          "statistics": {
+            "mean": 642.9635009765625,
+            "minimum": 139.77525329589844,
+            "maximum": 1169.9219970703125,
+            "stddev": 231.30217461997825,
+            "valid_percent": 100.0
+          },
+          "histogram": {
+            "count": 11,
+            "min": 139.77525329589844,
+            "max": 1169.9219970703125,
+            "buckets": [
+              49805,
+              77586,
+              102015,
+              141385,
+              170788,
+              159405,
+              137943,
+              112106,
+              76504,
+              21039
+            ]
+          }
+        }
+      ],
+      "file:size": 359250104,
+      "file:checksum": "e5020852e7d88e1f75193c",
+      "roles": [
+        "data"
+      ]
+    }
+  },
+  "collection": "OR_2023OLC_BLM_Fires_C25"
+}
