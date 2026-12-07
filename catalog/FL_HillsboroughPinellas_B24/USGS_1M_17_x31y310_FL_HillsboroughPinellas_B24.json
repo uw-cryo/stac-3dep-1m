@@ -1,0 +1,159 @@
+{
+  "type": "Feature",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json",
+    "https://stac-extensions.github.io/raster/v1.1.0/schema.json"
+  ],
+  "id": "USGS_1M_17_x31y310_FL_HillsboroughPinellas_B24",
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -82.93087059972679,
+          27.92139055442278
+        ],
+        [
+          -82.82917055826746,
+          27.922779046289637
+        ],
+        [
+          -82.83069507125629,
+          28.013114488642643
+        ],
+        [
+          -82.93247974894788,
+          28.011720725958853
+        ],
+        [
+          -82.93087059972679,
+          27.92139055442278
+        ]
+      ]
+    ]
+  },
+  "bbox": [
+    -82.93247974894788,
+    27.92139055442278,
+    -82.82917055826746,
+    28.013114488642643
+  ],
+  "properties": {
+    "start_datetime": "2025-01-08T00:00:00Z",
+    "end_datetime": "2025-01-30T00:00:00Z",
+    "proj:geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            309993.9999539773,
+            3089994.000051089
+          ],
+          [
+            320005.9999539773,
+            3089994.000051089
+          ],
+          [
+            320005.9999539773,
+            3100006.000051089
+          ],
+          [
+            309993.9999539773,
+            3100006.000051089
+          ],
+          [
+            309993.9999539773,
+            3089994.000051089
+          ]
+        ]
+      ]
+    },
+    "proj:bbox": [
+      309993.9999539773,
+      3089994.000051089,
+      320005.9999539773,
+      3100006.000051089
+    ],
+    "proj:shape": [
+      10012,
+      10012
+    ],
+    "proj:transform": [
+      1.0,
+      0.0,
+      309993.9999539773,
+      0.0,
+      -1.0,
+      3100006.000051089,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "datetime": null,
+    "proj:code": "EPSG:26917"
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "./collection.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "collection",
+      "href": "./collection.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "./collection.json",
+      "type": "application/json"
+    }
+  ],
+  "assets": {
+    "elevation": {
+      "href": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/FL_HillsboroughPinellas_B24/TIFF/USGS_1M_17_x31y310_FL_HillsboroughPinellas_B24.tif",
+      "type": "image/tiff; application=geotiff",
+      "raster:bands": [
+        {
+          "data_type": "float32",
+          "scale": 1.0,
+          "offset": 0.0,
+          "sampling": "area",
+          "nodata": -999999.0,
+          "statistics": {
+            "mean": -0.19159103254665286,
+            "minimum": -0.45110490918159485,
+            "maximum": 5.360494136810303,
+            "stddev": 0.7142680076891432,
+            "valid_percent": 15.663623809814453
+          },
+          "histogram": {
+            "count": 11,
+            "min": -0.45110490918159485,
+            "max": 5.360494136810303,
+            "buckets": [
+              143977,
+              1111,
+              3740,
+              9208,
+              5346,
+              570,
+              115,
+              38,
+              32,
+              108
+            ]
+          }
+        }
+      ],
+      "file:size": 14033301,
+      "file:checksum": "e502089df726a5625d1bb2",
+      "roles": [
+        "data"
+      ]
+    }
+  },
+  "collection": "FL_HillsboroughPinellas_B24"
+}
