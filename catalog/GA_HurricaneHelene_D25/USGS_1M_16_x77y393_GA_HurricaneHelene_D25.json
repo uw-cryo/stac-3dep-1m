@@ -1,0 +1,159 @@
+{
+  "type": "Feature",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json",
+    "https://stac-extensions.github.io/raster/v1.1.0/schema.json"
+  ],
+  "id": "USGS_1M_16_x77y393_GA_HurricaneHelene_D25",
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -84.02760164154408,
+          35.386774392419106
+        ],
+        [
+          -83.91751803526535,
+          35.3840134151357
+        ],
+        [
+          -83.91407788611183,
+          35.47415848056108
+        ],
+        [
+          -84.02428389909934,
+          35.47692861455357
+        ],
+        [
+          -84.02760164154408,
+          35.386774392419106
+        ]
+      ]
+    ]
+  },
+  "bbox": [
+    -84.02760164154408,
+    35.3840134151357,
+    -83.91407788611183,
+    35.47692861455357
+  ],
+  "properties": {
+    "start_datetime": "2025-06-20T00:00:00Z",
+    "end_datetime": "2025-11-11T00:00:00Z",
+    "proj:geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            769993.9996995798,
+            3919994.000318862
+          ],
+          [
+            780005.9996995798,
+            3919994.000318862
+          ],
+          [
+            780005.9996995798,
+            3930006.000318862
+          ],
+          [
+            769993.9996995798,
+            3930006.000318862
+          ],
+          [
+            769993.9996995798,
+            3919994.000318862
+          ]
+        ]
+      ]
+    },
+    "proj:bbox": [
+      769993.9996995798,
+      3919994.000318862,
+      780005.9996995798,
+      3930006.000318862
+    ],
+    "proj:shape": [
+      10012,
+      10012
+    ],
+    "proj:transform": [
+      1.0,
+      0.0,
+      769993.9996995798,
+      0.0,
+      -1.0,
+      3930006.000318862,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "datetime": null,
+    "proj:code": "EPSG:26916"
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "./collection.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "collection",
+      "href": "./collection.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "./collection.json",
+      "type": "application/json"
+    }
+  ],
+  "assets": {
+    "elevation": {
+      "href": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/GA_HurricaneHelene_D25/TIFF/USGS_1M_16_x77y393_GA_HurricaneHelene_D25.tif",
+      "type": "image/tiff; application=geotiff",
+      "raster:bands": [
+        {
+          "data_type": "float32",
+          "scale": 1.0,
+          "offset": 0.0,
+          "sampling": "area",
+          "nodata": -999999.0,
+          "statistics": {
+            "mean": 726.8676949865112,
+            "minimum": 329.8900146484375,
+            "maximum": 1336.380859375,
+            "stddev": 221.4312238029644,
+            "valid_percent": 33.300209045410156
+          },
+          "histogram": {
+            "count": 11,
+            "min": 329.8900146484375,
+            "max": 1336.380859375,
+            "buckets": [
+              15331,
+              46810,
+              85181,
+              67690,
+              30854,
+              27840,
+              31124,
+              24745,
+              13989,
+              5614
+            ]
+          }
+        }
+      ],
+      "file:size": 116824103,
+      "file:checksum": "e5020891fe66489e8246c4",
+      "roles": [
+        "data"
+      ]
+    }
+  },
+  "collection": "GA_HurricaneHelene_D25"
+}
