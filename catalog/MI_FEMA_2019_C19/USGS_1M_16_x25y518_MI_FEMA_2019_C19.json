@@ -1,0 +1,159 @@
+{
+  "type": "Feature",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json",
+    "https://stac-extensions.github.io/raster/v1.1.0/schema.json"
+  ],
+  "id": "USGS_1M_16_x25y518_MI_FEMA_2019_C19",
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -90.26647999182906,
+          46.63685272854676
+        ],
+        [
+          -90.13587113233724,
+          46.64051078734855
+        ],
+        [
+          -90.14108667233234,
+          46.73047604471971
+        ],
+        [
+          -90.27191183322394,
+          46.72680653824657
+        ],
+        [
+          -90.26647999182906,
+          46.63685272854676
+        ]
+      ]
+    ]
+  },
+  "bbox": [
+    -90.27191183322394,
+    46.63685272854676,
+    -90.13587113233724,
+    46.73047604471971
+  ],
+  "properties": {
+    "start_datetime": "2019-05-07T00:00:00Z",
+    "end_datetime": "2021-06-07T00:00:00Z",
+    "proj:geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            249993.99969242254,
+            5169994.000334527
+          ],
+          [
+            260005.99969242254,
+            5169994.000334527
+          ],
+          [
+            260005.99969242254,
+            5180006.000334527
+          ],
+          [
+            249993.99969242254,
+            5180006.000334527
+          ],
+          [
+            249993.99969242254,
+            5169994.000334527
+          ]
+        ]
+      ]
+    },
+    "proj:bbox": [
+      249993.99969242254,
+      5169994.000334527,
+      260005.99969242254,
+      5180006.000334527
+    ],
+    "proj:shape": [
+      10012,
+      10012
+    ],
+    "proj:transform": [
+      1.0,
+      0.0,
+      249993.99969242254,
+      0.0,
+      -1.0,
+      5180006.000334527,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "datetime": null,
+    "proj:code": "EPSG:26916"
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "./collection.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "collection",
+      "href": "./collection.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "./collection.json",
+      "type": "application/json"
+    }
+  ],
+  "assets": {
+    "elevation": {
+      "href": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/MI_FEMA_2019_C19/TIFF/USGS_1M_16_x25y518_MI_FEMA_2019_C19.tif",
+      "type": "image/tiff; application=geotiff",
+      "raster:bands": [
+        {
+          "data_type": "float32",
+          "scale": 1.0,
+          "offset": 0.0,
+          "sampling": "area",
+          "nodata": -999999.0,
+          "statistics": {
+            "mean": 183.48745388454861,
+            "minimum": 183.48745727539062,
+            "maximum": 183.48745727539062,
+            "stddev": 3.390842010730921e-06,
+            "valid_percent": 0.0274658203125
+          },
+          "histogram": {
+            "count": 11,
+            "min": 182.98745727539062,
+            "max": 183.98745727539062,
+            "buckets": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              288,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      ],
+      "file:size": 3688359,
+      "file:checksum": "e502089433352cf8feb38f",
+      "roles": [
+        "data"
+      ]
+    }
+  },
+  "collection": "MI_FEMA_2019_C19"
+}

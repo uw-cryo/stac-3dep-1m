@@ -1,0 +1,159 @@
+{
+  "type": "Feature",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json",
+    "https://stac-extensions.github.io/raster/v1.1.0/schema.json"
+  ],
+  "id": "USGS_1M_15_x27y434_KS_3CountyDualSensor_D25",
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -95.65933987799232,
+          39.08876551619983
+        ],
+        [
+          -95.54368957142731,
+          39.09134761818632
+        ],
+        [
+          -95.54693672412216,
+          39.18147798385866
+        ],
+        [
+          -95.66273424851663,
+          39.17888762553943
+        ],
+        [
+          -95.65933987799232,
+          39.08876551619983
+        ]
+      ]
+    ]
+  },
+  "bbox": [
+    -95.66273424851663,
+    39.08876551619983,
+    -95.54368957142731,
+    39.18147798385866
+  ],
+  "properties": {
+    "start_datetime": "2025-11-03T00:00:00Z",
+    "end_datetime": "2025-11-16T00:00:00Z",
+    "proj:geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            269994.00001436006,
+            4329994.000342834
+          ],
+          [
+            280006.00001436006,
+            4329994.000342834
+          ],
+          [
+            280006.00001436006,
+            4340006.000342834
+          ],
+          [
+            269994.00001436006,
+            4340006.000342834
+          ],
+          [
+            269994.00001436006,
+            4329994.000342834
+          ]
+        ]
+      ]
+    },
+    "proj:bbox": [
+      269994.00001436006,
+      4329994.000342834,
+      280006.00001436006,
+      4340006.000342834
+    ],
+    "proj:shape": [
+      10012,
+      10012
+    ],
+    "proj:transform": [
+      1.0,
+      0.0,
+      269994.00001436006,
+      0.0,
+      -1.0,
+      4340006.000342834,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "datetime": null,
+    "proj:code": "EPSG:26915"
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "./collection.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "collection",
+      "href": "./collection.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "./collection.json",
+      "type": "application/json"
+    }
+  ],
+  "assets": {
+    "elevation": {
+      "href": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/KS_3CountyDualSensor_D25/TIFF/USGS_1M_15_x27y434_KS_3CountyDualSensor_D25.tif",
+      "type": "image/tiff; application=geotiff",
+      "raster:bands": [
+        {
+          "data_type": "float32",
+          "scale": 1.0,
+          "offset": 0.0,
+          "sampling": "area",
+          "nodata": -999999.0,
+          "statistics": {
+            "mean": 295.7223815917969,
+            "minimum": 258.57000732421875,
+            "maximum": 341.86334228515625,
+            "stddev": 15.99565834178028,
+            "valid_percent": 100.0
+          },
+          "histogram": {
+            "count": 11,
+            "min": 258.57000732421875,
+            "max": 341.86334228515625,
+            "buckets": [
+              43260,
+              94097,
+              106941,
+              169092,
+              209516,
+              187198,
+              137906,
+              76598,
+              19187,
+              4781
+            ]
+          }
+        }
+      ],
+      "file:size": 310966962,
+      "file:checksum": "e50208a1ee5a71faa326b4",
+      "roles": [
+        "data"
+      ]
+    }
+  },
+  "collection": "KS_3CountyDualSensor_D25"
+}
