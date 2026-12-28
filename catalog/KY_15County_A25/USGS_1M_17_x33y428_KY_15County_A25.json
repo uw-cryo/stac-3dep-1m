@@ -1,0 +1,159 @@
+{
+  "type": "Feature",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json",
+    "https://stac-extensions.github.io/raster/v1.1.0/schema.json"
+  ],
+  "id": "USGS_1M_17_x33y428_KY_15County_A25",
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -82.95125043452389,
+          38.56214412576095
+        ],
+        [
+          -82.83639376812047,
+          38.56400292178397
+        ],
+        [
+          -82.83869467886706,
+          38.654184168677666
+        ],
+        [
+          -82.95369503855575,
+          38.65231940151208
+        ],
+        [
+          -82.95125043452389,
+          38.56214412576095
+        ]
+      ]
+    ]
+  },
+  "bbox": [
+    -82.95369503855575,
+    38.56214412576095,
+    -82.83639376812047,
+    38.654184168677666
+  ],
+  "properties": {
+    "start_datetime": "2025-03-03T00:00:00Z",
+    "end_datetime": "2026-03-12T00:00:00Z",
+    "proj:geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            329994.00000030926,
+            4269994.00000609
+          ],
+          [
+            340006.00000030926,
+            4269994.00000609
+          ],
+          [
+            340006.00000030926,
+            4280006.00000609
+          ],
+          [
+            329994.00000030926,
+            4280006.00000609
+          ],
+          [
+            329994.00000030926,
+            4269994.00000609
+          ]
+        ]
+      ]
+    },
+    "proj:bbox": [
+      329994.00000030926,
+      4269994.00000609,
+      340006.00000030926,
+      4280006.00000609
+    ],
+    "proj:shape": [
+      10012,
+      10012
+    ],
+    "proj:transform": [
+      1.0,
+      0.0,
+      329994.00000030926,
+      0.0,
+      -1.0,
+      4280006.00000609,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "datetime": null,
+    "proj:code": "EPSG:26917"
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "./collection.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "collection",
+      "href": "./collection.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "./collection.json",
+      "type": "application/json"
+    }
+  ],
+  "assets": {
+    "elevation": {
+      "href": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/KY_15County_A25/TIFF/USGS_1M_17_x33y428_KY_15County_A25.tif",
+      "type": "image/tiff; application=geotiff",
+      "raster:bands": [
+        {
+          "data_type": "float32",
+          "scale": 1.0,
+          "offset": 0.0,
+          "sampling": "area",
+          "nodata": -999999.0,
+          "statistics": {
+            "mean": 214.00454977041176,
+            "minimum": 149.7180633544922,
+            "maximum": 315.1734924316406,
+            "stddev": 39.2610537816479,
+            "valid_percent": 93.10846328735352
+          },
+          "histogram": {
+            "count": 11,
+            "min": 149.7180633544922,
+            "max": 315.1734924316406,
+            "buckets": [
+              164625,
+              134752,
+              78893,
+              102757,
+              128489,
+              139123,
+              129477,
+              73819,
+              22890,
+              1488
+            ]
+          }
+        }
+      ],
+      "file:size": 333215993,
+      "file:checksum": "e502081114b0bdec24bc4c",
+      "roles": [
+        "data"
+      ]
+    }
+  },
+  "collection": "KY_15County_A25"
+}
