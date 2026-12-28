@@ -1,0 +1,159 @@
+{
+  "type": "Feature",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json",
+    "https://stac-extensions.github.io/raster/v1.1.0/schema.json"
+  ],
+  "id": "USGS_1M_15_x55y428_Boone_County_Lidar",
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -92.42605091634354,
+          38.57700299185499
+        ],
+        [
+          -92.31111662215366,
+          38.57638297071352
+        ],
+        [
+          -92.31025297616928,
+          38.66660399473448
+        ],
+        [
+          -92.42533134104835,
+          38.66722600836384
+        ],
+        [
+          -92.42605091634354,
+          38.57700299185499
+        ]
+      ]
+    ]
+  },
+  "bbox": [
+    -92.42605091634354,
+    38.57638297071352,
+    -92.31025297616928,
+    38.66722600836384
+  ],
+  "properties": {
+    "start_datetime": "2015-01-30T00:00:00Z",
+    "end_datetime": "2015-03-12T00:00:00Z",
+    "proj:geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            549994.000002827,
+            4269994.000342443
+          ],
+          [
+            560006.000002827,
+            4269994.000342443
+          ],
+          [
+            560006.000002827,
+            4280006.000342443
+          ],
+          [
+            549994.000002827,
+            4280006.000342443
+          ],
+          [
+            549994.000002827,
+            4269994.000342443
+          ]
+        ]
+      ]
+    },
+    "proj:bbox": [
+      549994.000002827,
+      4269994.000342443,
+      560006.000002827,
+      4280006.000342443
+    ],
+    "proj:shape": [
+      10012,
+      10012
+    ],
+    "proj:transform": [
+      1.0,
+      0.0,
+      549994.000002827,
+      0.0,
+      -1.0,
+      4280006.000342443,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "datetime": null,
+    "proj:code": "EPSG:26915"
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "./collection.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "collection",
+      "href": "./collection.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "./collection.json",
+      "type": "application/json"
+    }
+  ],
+  "assets": {
+    "elevation": {
+      "href": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/Boone_County_Lidar/TIFF/USGS_1M_15_x55y428_Boone_County_Lidar.tif",
+      "type": "image/tiff; application=geotiff",
+      "raster:bands": [
+        {
+          "data_type": "float32",
+          "scale": 1.0,
+          "offset": 0.0,
+          "sampling": "area",
+          "nodata": -999999.0,
+          "statistics": {
+            "mean": 185.58055384615383,
+            "minimum": 164.85781860351562,
+            "maximum": 229.94876098632812,
+            "stddev": 19.30001907754295,
+            "valid_percent": 0.7748603820800781
+          },
+          "histogram": {
+            "count": 11,
+            "min": 164.85781860351562,
+            "max": 229.94876098632812,
+            "buckets": [
+              4207,
+              136,
+              176,
+              215,
+              773,
+              719,
+              686,
+              566,
+              446,
+              201
+            ]
+          }
+        }
+      ],
+      "file:size": 6212041,
+      "file:checksum": "e50208a1621521481f854c",
+      "roles": [
+        "data"
+      ]
+    }
+  },
+  "collection": "Boone_County_Lidar"
+}
